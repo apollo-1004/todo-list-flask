@@ -18,3 +18,5 @@ venv
 # editor
 .ropeproject
 .vscode
+
+AUTO_HISTORY.txt
