@@ -4,3 +4,4 @@
 2023-01-17 11:44:57 +0000 - Added unit tests for authentication module
 2023-01-17 14:48:16 +0000 - Fixed issue with CSRF protection
 2023-01-17 16:38:06 +0000 - Implemented role-based access control
+2023-01-19 11:11:16 +0000 - Added support for Docker deployment
