@@ -14,3 +14,4 @@
 2023-02-04 10:18:33 +0000 - Implemented search functionality
 2023-02-04 16:21:34 +0000 - Fixed issue with file downloads
 2023-02-04 12:32:56 +0000 - Fixed issue with infinite scroll
+2023-02-06 09:04:39 +0000 - Added support for geolocation
