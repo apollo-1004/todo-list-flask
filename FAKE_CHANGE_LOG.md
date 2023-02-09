@@ -17,3 +17,4 @@
 2023-02-06 09:04:39 +0000 - Added support for geolocation
 2023-02-06 11:35:54 +0000 - Fixed issue with database connection pooling
 2023-02-06 17:50:06 +0000 - Removed deprecated code
+2023-02-09 12:39:12 +0000 - Fixed XSS vulnerability
