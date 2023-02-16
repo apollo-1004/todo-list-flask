@@ -20,3 +20,4 @@
 2023-02-09 12:39:12 +0000 - Fixed XSS vulnerability
 2023-02-16 19:17:14 +0000 - Implemented two-factor authentication
 2023-02-16 11:11:00 +0000 - Fixed issue with memory
+2023-02-16 09:45:00 +0000 - Added support for OAuth authentication
