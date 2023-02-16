@@ -21,3 +21,4 @@
 2023-02-16 19:17:14 +0000 - Implemented two-factor authentication
 2023-02-16 11:11:00 +0000 - Fixed issue with memory
 2023-02-16 09:45:00 +0000 - Added support for OAuth authentication
+2023-02-16 17:41:30 +0000 - Added logging for debugging purposes
