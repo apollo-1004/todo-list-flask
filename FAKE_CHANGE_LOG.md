@@ -24,3 +24,4 @@
 2023-02-16 17:41:30 +0000 - Added logging for debugging purposes
 2023-02-18 17:08:50 +0000 - Fixed issue with memory
 2023-02-18 10:03:07 +0000 - Fixed broken links in documentation
+2023-02-18 10:06:43 +0000 - Implemented new UI design
