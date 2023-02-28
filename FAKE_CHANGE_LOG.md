@@ -25,3 +25,4 @@
 2023-02-18 17:08:50 +0000 - Fixed issue with memory
 2023-02-18 10:03:07 +0000 - Fixed broken links in documentation
 2023-02-18 10:06:43 +0000 - Implemented new UI design
+2023-02-28 17:52:12 +0000 - Implemented password hashing for user authentication
