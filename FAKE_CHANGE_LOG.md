@@ -30,3 +30,4 @@
 2023-02-28 14:25:08 +0000 - Removed deprecated code
 2023-03-02 17:51:09 +0000 - Fixed memory leak issue
 2023-03-02 14:52:54 +0000 - Added support for Docker deployment
+2023-03-02 19:44:05 +0000 - Resolved compatibility issues with Python 3.9
